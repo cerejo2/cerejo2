@@ -42,8 +42,15 @@ A aprender este semestre:
 
 ## Projetos
 
+### Em destaque: [Code2Diagram](https://github.com/cerejo2/code2diagram)
+
+Engenharia reversa de código para diagramas. Lê um projeto em Java, C, Bash ou SQL e desenha os diagramas que se pedem nas aulas: classes UML, esquemas relacionais, ER de Chen e pé de galinha, grafos de chamadas e fluxogramas ISO 5807. Cada seta aponta para a linha de código que a justifica, e o desenho fica editável. Deteta sete padrões de desenho em Java e corre todo no browser, sem servidor. [Experimentar](https://cerejo2.github.io/code2diagram/)
+
+<a href="https://cerejo2.github.io/code2diagram/"><img src="https://raw.githubusercontent.com/cerejo2/code2diagram/main/docs/media/demo.gif" width="100%" alt="Code2Diagram: abrir um exemplo, escolher o diagrama de classes, mudar para o tema desenhado à mão e arrastar uma classe"></a>
+
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [**Code2Diagram**](https://github.com/cerejo2/code2diagram) | Código Java, C, Bash e SQL transformado em diagramas UML, ER e fluxogramas editáveis. Precisão medida contra 140 diagramas de referência. [Ver a página](https://cerejo2.github.io/code2diagram/) | TypeScript · React · tree-sitter (WASM) · ELK · Web Workers |
 | [**CV interativo**](https://github.com/cerejo2/cv) | Um qubit que se pode medir e um circuito de competências. [Ver a página](https://cerejo2.github.io/cv/) | HTML · CSS · JavaScript |
 | [**Analisador de Xadrez**](https://github.com/cerejo2/Analisador-Xadrez) | Lê um tabuleiro de xadrez a partir do ecrã, segue as jogadas e analisa-as com o Stockfish. Visão feita à mão em NumPy. | Python · NumPy · pywebview |
 | [**Loop**](https://github.com/cerejo2/MAS-Project) | Loja online de eletrónica recondicionada, em equipa de 4. Fiz o serviço de persistência. | TypeScript · React · Vite |
@@ -69,6 +76,7 @@ I am a second-year Computer Engineering student at the University of Aveiro, Por
 - First year completed, with a 15.5/20 average.
 - In my last year of high school I took a 100-hour quantum computing course in English (Qubit by Qubit) on my own initiative, with a final grade of 99%.
 - I work with Python, Java, TypeScript, Bash and Git, and I am learning C and SQL Server this semester.
+- My main project is [Code2Diagram](https://github.com/cerejo2/code2diagram): it reverse-engineers Java, C, Bash and SQL code into editable UML, ER and flowchart diagrams, entirely in the browser. [Try it](https://cerejo2.github.io/code2diagram/).
 
 [Interactive resume](https://cerejo2.github.io/cv/?lang=en) · [Resume (PDF)](https://cerejo2.github.io/cv/CV_Rodrigo_Cerejo_EN.pdf) · [cerejo@ua.pt](mailto:cerejo@ua.pt)
 
