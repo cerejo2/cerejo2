@@ -42,12 +42,6 @@ A aprender este semestre:
 
 ## Projetos
 
-### Em destaque: [Code2Diagram](https://github.com/cerejo2/code2diagram)
-
-Engenharia reversa de código para diagramas. Lê um projeto em Java, C, Bash ou SQL e desenha os diagramas que se pedem nas aulas: classes UML, esquemas relacionais, ER de Chen e pé de galinha, grafos de chamadas e fluxogramas ISO 5807. Cada seta aponta para a linha de código que a justifica, e o desenho fica editável. Deteta sete padrões de desenho em Java e corre todo no browser, sem servidor. [Experimentar](https://cerejo2.github.io/code2diagram/)
-
-<a href="https://cerejo2.github.io/code2diagram/"><img src="https://raw.githubusercontent.com/cerejo2/code2diagram/main/docs/media/demo.gif" width="100%" alt="Code2Diagram: abrir um exemplo, escolher o diagrama de classes, mudar para o tema desenhado à mão e arrastar uma classe"></a>
-
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [**Code2Diagram**](https://github.com/cerejo2/code2diagram) | Código Java, C, Bash e SQL transformado em diagramas UML, ER e fluxogramas editáveis. Precisão medida contra 140 diagramas de referência. [Ver a página](https://cerejo2.github.io/code2diagram/) | TypeScript · React · tree-sitter (WASM) · ELK · Web Workers |
