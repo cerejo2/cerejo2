@@ -44,15 +44,11 @@ A aprender este semestre:
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**Code2Diagram**](https://github.com/cerejo2/code2diagram) | Código Java, C, Bash e SQL transformado em diagramas UML, ER e fluxogramas editáveis. Precisão medida contra 140 diagramas de referência. [Ver a página](https://cerejo2.github.io/code2diagram/) | TypeScript · React · tree-sitter (WASM) · ELK · Web Workers |
-| [**CV interativo**](https://github.com/cerejo2/cv) | Um qubit que se pode medir e um circuito de competências. [Ver a página](https://cerejo2.github.io/cv/) | HTML · CSS · JavaScript |
-| [**Analisador de Xadrez**](https://github.com/cerejo2/Analisador-Xadrez) | Lê um tabuleiro de xadrez a partir do ecrã, segue as jogadas e analisa-as com o Stockfish. Visão feita à mão em NumPy. | Python · NumPy · pywebview |
-| [**Loop**](https://github.com/cerejo2/MAS-Project) | Loja online de eletrónica recondicionada, em equipa de 4. Fiz o serviço de persistência. | TypeScript · React · Vite |
-| [**Layerwise**](https://github.com/cerejo2/layerwise) | Assistente de impressão 3D que corre todo no browser. «Diz-me para que serve a peça»: encontra a orientação, as definições e os cortes, e explica porquê. Open source. Em desenvolvimento: o motor de orientação já funciona (STL, OBJ e 3MF, com reparação de malhas), e o primeiro ecrã também: clicas nas faces para marcar forças, ou uma IA (Claude, Gemini ou Ollama) olha para a peça e sugere as respostas. | TypeScript · React · three.js · Web Workers · Claude API |
-| **vp** | Monitor de integridade de ficheiros, com 48 testes automáticos. Trabalho de par. | Bash · Linux · Git |
-| **Oficina** | Base de dados de uma oficina automóvel, em 13 tabelas. A decorrer. | SQL Server · T-SQL |
-
-O código do `vp` e da `Oficina` é de trabalhos de cadeiras em curso; mostro-o a pedido.
+| [**Code2Diagram**](https://github.com/cerejo2/code2diagram) | Transforma código Java, C, Bash e SQL em diagramas (UML, ER e fluxogramas) que podes editar. [Experimentar](https://cerejo2.github.io/code2diagram/) | TypeScript · React · tree-sitter (WASM) · ELK · Web Workers |
+| [**CV interativo**](https://github.com/cerejo2/cv) | O meu CV numa página interativa, com um qubit que podes medir. [Ver a página](https://cerejo2.github.io/cv/) | HTML · CSS · JavaScript |
+| [**Analisador de Xadrez**](https://github.com/cerejo2/Analisador-Xadrez) | Lê o tabuleiro de xadrez no ecrã e analisa cada jogada com o Stockfish. | Python · NumPy · pywebview |
+| [**Loop**](https://github.com/cerejo2/MAS-Project) | Loja online de eletrónica recondicionada, feita em equipa de 4. Fiz a parte que guarda os dados. | TypeScript · React · Vite |
+| [**Layerwise**](https://github.com/cerejo2/layerwise) | Ajuda a imprimir peças em 3D: dizes para que serve a peça e ele escolhe a melhor posição e as definições de impressão. Em desenvolvimento. | TypeScript · React · three.js · Web Workers · Claude API |
 
 ## Contribuições
 
