@@ -48,7 +48,7 @@ A aprender este semestre:
 | [**CV interativo**](https://github.com/cerejo2/cv) | O meu CV numa página interativa, com um qubit que podes medir. [Ver a página](https://cerejo2.github.io/cv/) | HTML · CSS · JavaScript |
 | [**Analisador de Xadrez**](https://github.com/cerejo2/Analisador-Xadrez) | Lê o tabuleiro de xadrez no ecrã e analisa cada jogada com o Stockfish. | Python · NumPy · pywebview |
 | [**Loop**](https://github.com/cerejo2/MAS-Project) | Loja online de eletrónica recondicionada, feita em equipa de 4. Fiz a parte que guarda os dados. | TypeScript · React · Vite |
-| [**Layerwise**](https://github.com/cerejo2/layerwise) | Ajuda a imprimir peças em 3D: dizes para que serve a peça e ele escolhe a melhor posição e as definições de impressão. Em desenvolvimento. | TypeScript · React · three.js · Web Workers · Claude API |
+| [**Layerwise**](https://github.com/cerejo2/layerwise) | Ajuda a imprimir peças em 3D: dizes para que serve a peça e ele escolhe a melhor posição e as definições de impressão. Em desenvolvimento. [Experimentar](https://cerejo2.github.io/layerwise/) | TypeScript · React · three.js · Web Workers · Claude API |
 
 ## Contribuições
 
